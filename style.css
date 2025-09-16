@@ -1,0 +1,132 @@
+:root {
+--primary: #e67e22;
+--dark: #2c3e50;
+--light: #f9f9f9;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: "Segoe UI", Arial, sans-serif;
+background: var(--light);
+color: var(--dark);
+line-height: 1.6;
+direction: rtl;
+}
+a { text-decoration: none; color: var(--dark); }
+ul { list-style: none; }
+/* Header */
+header {
+background: var(--primary);
+color: #fff;
+padding: 15px 20px;
+}
+header .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+nav ul {
+display: flex;
+gap: 15px;
+}
+nav a {
+color: #fff;
+padding: 6px 10px;
+border-radius: 4px;
+}
+nav a:hover {
+background: rgba(255,255,255,0.2);
+}
+/* Hero / images */
+.hero {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+margin: 20px auto;
+}
+.hero img {
+width: 100%;
+border-radius: 8px;
+}
+/* Sections */
+.container {
+max-width: 1100px;
+margin: auto;
+padding: 20px;
+}
+.grid-3 {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+.card {
+background: #fff;
+padding: 15px;
+border-radius: 8px;
+box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+text-align: center;
+}
+/* Tables */
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+}
+table, th, td {
+border: 1px solid #ddd;
+}
+th, td {
+padding: 10px;
+text-align: center;
+}
+/* Forms */
+form {
+background: #fff;
+padding: 20px;
+border-radius: 8px;
+}
+form .form-row {
+margin-bottom: 12px;
+display: flex;
+flex-direction: column;
+}
+input, textarea {
+padding: 10px;
+border: 1px solid #ddd;
+border-radius: 6px;
+}
+input[type="submit"] {
+background: var(--primary);
+color: #fff;
+border: none;
+cursor: pointer;
+}
+input[type="submit"]:hover {
+background: #d35400;
+}
+/* Aside */
+aside {
+background: #fff;
+padding: 15px;
+border-radius: 8px;
+margin-top: 20px;
+}
+/* Footer */
+footer {
+text-align: center;
+background: var(--dark);
+color: #fff;
+padding: 15px;
+margin-top: 20px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+.hero {
+grid-template-columns: 1fr;
+}
+.grid-3 {
+grid-template-columns: 1fr;
+}
+nav ul {
+flex-direction: column;
+}
+}
